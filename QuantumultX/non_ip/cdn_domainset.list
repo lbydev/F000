@@ -1024,7 +1024,6 @@ HOST-SUFFIX,picsum.photos,CDN
 HOST-SUFFIX,place-hold.it,CDN
 HOST-SUFFIX,pomf2.lain.la,CDN
 HOST-SUFFIX,r2.dejavu.moe,CDN
-HOST-SUFFIX,r2cdn.c7d.dev,CDN
 HOST-SUFFIX,randomuser.me,CDN
 HOST-SUFFIX,rawgithub.com,CDN
 HOST-SUFFIX,rcsobjects.it,CDN
@@ -1341,7 +1340,6 @@ HOST-SUFFIX,s1.divhunt.com,CDN
 HOST-SUFFIX,s3.2233778.xyz,CDN
 HOST-SUFFIX,sbcdnvideo.com,CDN
 HOST-SUFFIX,scache.vzw.com,CDN
-HOST-SUFFIX,scdn.clerk.com,CDN
 HOST-SUFFIX,sdata.ndtv.com,CDN
 HOST-SUFFIX,sdk.qikify.com,CDN
 HOST-SUFFIX,sentry-cdn.com,CDN
@@ -1369,7 +1367,6 @@ HOST-SUFFIX,static.reo.dev,CDN
 HOST-SUFFIX,static.snyk.io,CDN
 HOST-SUFFIX,static.toss.im,CDN
 HOST-SUFFIX,static.xns.one,CDN
-HOST-SUFFIX,static.yfsp.tv,CDN
 HOST-SUFFIX,stc.utdstc.com,CDN
 HOST-SUFFIX,sthlstatic.com,CDN
 HOST-SUFFIX,stream.mux.com,CDN
@@ -1642,7 +1639,6 @@ HOST-SUFFIX,net.anydesk.com,CDN
 HOST-SUFFIX,nftstorage.link,CDN
 HOST-SUFFIX,object.innei.in,CDN
 HOST-SUFFIX,objects.hit.moe,CDN
-HOST-SUFFIX,pacdn.500px.org,CDN
 HOST-SUFFIX,parastorage.com,CDN
 HOST-SUFFIX,pcz.javidol.org,CDN
 HOST-SUFFIX,permaweb.eu.org,CDN
@@ -1873,7 +1869,6 @@ HOST-SUFFIX,dc-telemetry.net,CDN
 HOST-SUFFIX,directupload.net,CDN
 HOST-SUFFIX,dockerstatic.com,CDN
 HOST-SUFFIX,dreamscape.cloud,CDN
-HOST-SUFFIX,drscdn.500px.org,CDN
 HOST-SUFFIX,e.deviantart.net,CDN
 HOST-SUFFIX,embed.lantern.io,CDN
 HOST-SUFFIX,embed.reddit.com,CDN
@@ -2037,7 +2032,6 @@ HOST-SUFFIX,s3.wasabisys.com,CDN
 HOST-SUFFIX,s8.maxstream.org,CDN
 HOST-SUFFIX,scribdassets.com,CDN
 HOST-SUFFIX,sdk.customfit.ai,CDN
-HOST-SUFFIX,segapi.clerk.com,CDN
 HOST-SUFFIX,shots.codepen.io,CDN
 HOST-SUFFIX,sny.monosnap.com,CDN
 HOST-SUFFIX,static.arxiv.org,CDN
@@ -2690,7 +2684,6 @@ HOST-SUFFIX,proxy.spigotmc.org,CDN
 HOST-SUFFIX,public.hare200.com,CDN
 HOST-SUFFIX,public.popclip.app,CDN
 HOST-SUFFIX,quip-marketing.com,CDN
-HOST-SUFFIX,r2cdn.corespeed.io,CDN
 HOST-SUFFIX,reader.readmoo.com,CDN
 HOST-SUFFIX,registry.oomol.com,CDN
 HOST-SUFFIX,replicate.delivery,CDN
@@ -3450,6 +3443,7 @@ HOST-SUFFIX,cdn.freebiesupply.com,CDN
 HOST-SUFFIX,cdn.heapanalytics.com,CDN
 HOST-SUFFIX,cdn.joincommunity.xyz,CDN
 HOST-SUFFIX,cdn.printfriendly.com,CDN
+HOST-SUFFIX,cdn.protect.clerk.com,CDN
 HOST-SUFFIX,cdn.prowritingaid.com,CDN
 HOST-SUFFIX,cdn.shoppinggives.com,CDN
 HOST-SUFFIX,cdn.simplelocalize.io,CDN
@@ -3543,7 +3537,6 @@ HOST-SUFFIX,media.cleanshot.cloud,CDN
 HOST-SUFFIX,media.games.dmm.co.jp,CDN
 HOST-SUFFIX,media.gettyimages.com,CDN
 HOST-SUFFIX,media.graphassets.com,CDN
-HOST-SUFFIX,media.hentaifreak.org,CDN
 HOST-SUFFIX,media.identity.ui.com,CDN
 HOST-SUFFIX,media.invisioncic.com,CDN
 HOST-SUFFIX,media.istockphoto.com,CDN
@@ -3875,7 +3868,6 @@ HOST-SUFFIX,assets.clever-cloud.com,CDN
 HOST-SUFFIX,assets.clickfunnels.com,CDN
 HOST-SUFFIX,assets.digitalocean.com,CDN
 HOST-SUFFIX,assets.lemonsqueezy.com,CDN
-HOST-SUFFIX,assets.mcp.corespeed.io,CDN
 HOST-SUFFIX,assets.science.nasa.gov,CDN
 HOST-SUFFIX,assets.singaporeair.com,CDN
 HOST-SUFFIX,assets.streamlinehq.com,CDN
@@ -4132,9 +4124,7 @@ HOST-SUFFIX,segment.digitalocean.com,CDN
 HOST-SUFFIX,service-icons.zeabur.com,CDN
 HOST-SUFFIX,settings.crashlytics.com,CDN
 HOST-SUFFIX,sf-coze-web-cdn.coze.com,CDN
-HOST-SUFFIX,showcase.abovemarket.com,CDN
 HOST-SUFFIX,sp-spiegel-de.spiegel.de,CDN
-HOST-SUFFIX,spotlightimage.biggo.com,CDN
 HOST-SUFFIX,static-assets.mapbox.com,CDN
 HOST-SUFFIX,static-assets.vinted.com,CDN
 HOST-SUFFIX,static-forms.klaviyo.com,CDN
@@ -4259,7 +4249,6 @@ HOST-SUFFIX,tiles.maps.opensearch.org,CDN
 HOST-SUFFIX,trekcdnprod.azureedge.net,CDN
 HOST-SUFFIX,tuf-repo-cdn.sigstore.dev,CDN
 HOST-SUFFIX,ubistatic2-a.akamaihd.net,CDN
-HOST-SUFFIX,unlimited-cdn.waifu2x.net,CDN
 HOST-SUFFIX,vz-2222604c-50b.b-cdn.net,CDN
 HOST-SUFFIX,vz-c0fe498e-5ab.b-cdn.net,CDN
 HOST-SUFFIX,web-assets.esetstatic.com,CDN
@@ -4576,6 +4565,7 @@ HOST-SUFFIX,android-safebrowsing.google.com,CDN
 HOST-SUFFIX,bookface-static.ycombinator.com,CDN
 HOST-SUFFIX,brand-assets.cne.ngc.nvidia.com,CDN
 HOST-SUFFIX,bunnycdn-video-assets.b-cdn.net,CDN
+HOST-SUFFIX,cdn-resize-prod-com.500px.cloud,CDN
 HOST-SUFFIX,cdn-widgetsrepository.yotpo.com,CDN
 HOST-SUFFIX,cdn.playersupport.riotgames.com,CDN
 HOST-SUFFIX,cdn.techcommunity.microsoft.com,CDN

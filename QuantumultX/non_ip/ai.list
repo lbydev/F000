@@ -40,7 +40,6 @@ HOST,aida.googleapis.com,AI
 HOST-SUFFIX,aistudio.google.com,AI
 HOST-SUFFIX,generativeai.google,AI
 HOST,aicode.googleapis.com,AI
-HOST,inference.codeium.com,AI
 HOST-SUFFIX,makersuite.google.com,AI
 HOST-SUFFIX,notebooklm.google.com,AI
 HOST,antigravity-unleash.goog,AI
