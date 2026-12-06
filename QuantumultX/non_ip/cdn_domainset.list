@@ -1038,6 +1038,7 @@ HOST-SUFFIX,s3.anilist.co,CDN
 HOST-SUFFIX,s3.envato.com,CDN
 HOST-SUFFIX,s3.go2778.com,CDN
 HOST-SUFFIX,s4.anilist.co,CDN
+HOST-SUFFIX,s53.erome.com,CDN
 HOST-SUFFIX,sat.windy.com,CDN
 HOST-SUFFIX,sendspace.com,CDN
 HOST-SUFFIX,sfbassets.com,CDN
@@ -1781,6 +1782,7 @@ HOST-SUFFIX,assets.volvo.com,CDN
 HOST-SUFFIX,assets.xmind.net,CDN
 HOST-SUFFIX,assets.zephr.com,CDN
 HOST-SUFFIX,assets2.canny.io,CDN
+HOST-SUFFIX,avatar.erome.com,CDN
 HOST-SUFFIX,badges.gitter.im,CDN
 HOST-SUFFIX,blackbaudcdn.net,CDN
 HOST-SUFFIX,blink-script.com,CDN
@@ -3564,6 +3566,7 @@ HOST-SUFFIX,quests.armorgames.com,CDN
 HOST-SUFFIX,resize-image.vocus.cc,CDN
 HOST-SUFFIX,resizing.flixster.com,CDN
 HOST-SUFFIX,resource-accel.fs.com,CDN
+HOST-SUFFIX,resource.flomoapp.com,CDN
 HOST-SUFFIX,resource.logitech.com,CDN
 HOST-SUFFIX,rest.happierleads.com,CDN
 HOST-SUFFIX,scontent.whatsapp.net,CDN
