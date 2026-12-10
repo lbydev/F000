@@ -16,7 +16,6 @@ HOST-SUFFIX,vz.download.prss.microsoft.com,Microsoft_CDN
 HOST-SUFFIX,lex.download.prss.microsoft.com,Microsoft_CDN
 HOST-SUFFIX,mbs.download.prss.microsoft.com,Microsoft_CDN
 HOST-SUFFIX,rsm.download.prss.microsoft.com,Microsoft_CDN
-HOST-SUFFIX,msdn.download.prss.microsoft.com,Microsoft_CDN
 HOST-SUFFIX,myvs.download.prss.microsoft.com,Microsoft_CDN
 HOST-SUFFIX,volic.download.prss.microsoft.com,Microsoft_CDN
 HOST-SUFFIX,lexuat.download.prss.microsoft.com,Microsoft_CDN
@@ -24,7 +23,6 @@ HOST-SUFFIX,oemsoc.download.prss.microsoft.com,Microsoft_CDN
 HOST-SUFFIX,vscode.download.prss.microsoft.com,Microsoft_CDN
 HOST-SUFFIX,windbg.download.prss.microsoft.com,Microsoft_CDN
 HOST-SUFFIX,download.visualstudio.microsoft.com,Microsoft_CDN
-HOST-SUFFIX,surface.download.prss.microsoft.com,Microsoft_CDN
 HOST-SUFFIX,cbdstest.download.prss.microsoft.com,Microsoft_CDN
 HOST-SUFFIX,software.download.prss.microsoft.com,Microsoft_CDN
 HOST-SUFFIX,surface.downloads.prss.microsoft.com,Microsoft_CDN
@@ -43,7 +41,6 @@ HOST-SUFFIX,itacademyuat.download.prss.microsoft.com,Microsoft_CDN
 HOST-SUFFIX,officemktuat.download.prss.microsoft.com,Microsoft_CDN
 HOST-SUFFIX,azurestackhub.download.prss.microsoft.com,Microsoft_CDN
 HOST-SUFFIX,dreamsparkuat.download.prss.microsoft.com,Microsoft_CDN
-HOST-SUFFIX,collaborateppe.download.prss.microsoft.com,Microsoft_CDN
 HOST-SUFFIX,mpnbenefitsrtl.download.prss.microsoft.com,Microsoft_CDN
 HOST-SUFFIX,azuremigratetest.download.prss.microsoft.com,Microsoft_CDN
 HOST-SUFFIX,azurestackhubuat.download.prss.microsoft.com,Microsoft_CDN
