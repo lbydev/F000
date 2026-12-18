@@ -1,4 +1,3 @@
-HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,Global
 HOST-SUFFIX,ac,Global
 HOST-SUFFIX,ai,Global
 HOST-SUFFIX,at,Global
@@ -1267,12 +1266,12 @@ HOST-SUFFIX,privateinternetaccess.com,Global
 HOST-SUFFIX,onepluscommunityserver.com,Global
 HOST-SUFFIX,returnyoutubedislikeapi.com,Global
 HOST-SUFFIX,certificate-transparency.org,Global
-HOST-KEYWORD,google,Global
 HOST-KEYWORD,blogspot,Global
-HOST-KEYWORD,facebook,Global
-HOST-KEYWORD,whatsapp,Global
-HOST-KEYWORD,discord,Global
-HOST-KEYWORD,sci-hub,Global
 HOST-KEYWORD,browserleaks,Global
+HOST-KEYWORD,discord,Global
 HOST-KEYWORD,dropbox,Global
+HOST-KEYWORD,facebook,Global
+HOST-KEYWORD,google,Global
 HOST-KEYWORD,pinterest,Global
+HOST-KEYWORD,sci-hub,Global
+HOST-KEYWORD,whatsapp,Global
